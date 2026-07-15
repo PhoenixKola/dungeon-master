@@ -1,0 +1,100 @@
+{
+  "_comment": "Files the game looks for. Drop matching files into assets/. Anything missing falls back to a coded default, so add them incrementally. Accepted image ext: .png .jpg .webp | audio: .ogg .wav .mp3",
+  "rooms": {
+    "dir": "assets/images/rooms",
+    "recommended_size": "1024x512 (2:1 banner)",
+    "files": {
+      "village_square": "village_square.png  -  Village Square",
+      "merchant_shop": "merchant_shop.png  -  Merchant Shop",
+      "forest_path": "forest_path.png  -  Forest Path",
+      "misty_grove": "misty_grove.png  -  Misty Grove",
+      "spider_hollow": "spider_hollow.png  -  Spider Hollow",
+      "old_bridge": "old_bridge.png  -  Old Bridge",
+      "abandoned_shrine": "abandoned_shrine.png  -  Abandoned Shrine",
+      "watchtower_ruins": "watchtower_ruins.png  -  Watchtower Ruins",
+      "watchtower_cellar": "watchtower_cellar.png  -  Watchtower Cellar",
+      "cave_entrance": "cave_entrance.png  -  Cave Entrance",
+      "dark_tunnel": "dark_tunnel.png  -  Dark Tunnel",
+      "troll_den": "troll_den.png  -  Troll Den",
+      "goblin_nest": "goblin_nest.png  -  Goblin Nest",
+      "ancient_gate": "ancient_gate.png  -  Ancient Gate",
+      "ancient_chamber": "ancient_chamber.png  -  Ancient Chamber",
+      "smithy": "smithy.png  -  The Smithy",
+      "moonwell": "moonwell.png  -  The Moonwell",
+      "frostfall_cave": "frostfall_cave.png  -  Frostfall Cave",
+      "frostfall_depths": "frostfall_depths.png  -  Frostfall Depths",
+      "blighted_marsh": "blighted_marsh.png  -  Blighted Marsh",
+      "drowned_causeway": "drowned_causeway.png  -  Drowned Causeway",
+      "witch_hut": "witch_hut.png  -  Grissel's Hut",
+      "sunken_crypt": "sunken_crypt.png  -  Sunken Crypt",
+      "crypt_depths": "crypt_depths.png  -  Crypt Depths"
+    }
+  },
+  "portraits": {
+    "dir": "assets/portraits",
+    "recommended_size": "256x256 square",
+    "files": {
+      "goblin": "goblin.png  -  Goblin",
+      "wolf": "wolf.png  -  Wolf",
+      "cave_bat": "cave_bat.png  -  Cave Bat",
+      "skeleton": "skeleton.png  -  Skeleton",
+      "shadow_spider": "shadow_spider.png  -  Shadow Spider",
+      "goblin_chief": "goblin_chief.png  -  Goblin Chief",
+      "cave_troll": "cave_troll.png  -  Cave Troll",
+      "moon_guardian": "moon_guardian.png  -  Moon Guardian",
+      "giant_rat": "giant_rat.png  -  Giant Rat",
+      "bandit_thug": "bandit_thug.png  -  Bandit Thug",
+      "frost_wraith": "frost_wraith.png  -  Frost Wraith",
+      "frost_warden": "frost_warden.png  -  Frost Warden",
+      "bog_lurker": "bog_lurker.png  -  Bog Lurker",
+      "marsh_wisp": "marsh_wisp.png  -  Marsh Wisp",
+      "crypt_shade": "crypt_shade.png  -  Crypt Shade",
+      "drowned_king": "drowned_king.png  -  Vorlag, the Drowned King"
+    }
+  },
+  "sfx": {
+    "dir": "assets/audio/sfx",
+    "note": "short one-shots, <1s",
+    "files": {
+      "hit": "hit.ogg — physical hit lands",
+      "crit": "crit.ogg — critical hit",
+      "miss": "miss.ogg — attack whiffs",
+      "player_hurt": "player_hurt.ogg — you take damage",
+      "heal": "heal.ogg — healing",
+      "cast": "cast.ogg — spell cast",
+      "enemy_defeated": "enemy_defeated.ogg — enemy dies",
+      "level_up": "level_up.ogg — level up jingle",
+      "gold": "gold.ogg — coin pickup",
+      "loot": "loot.ogg — item pickup",
+      "telegraph": "telegraph.ogg — enemy winds up a heavy attack",
+      "ui_click": "ui_click.ogg — button/menu click",
+      "defeat": "defeat.ogg — game over",
+      "victory": "victory.ogg — combat won"
+    }
+  },
+  "music": {
+    "dir": "assets/audio/music",
+    "note": "seamless loops, 1-3 min. Map biomes to tracks in engine/assets or per-room 'music' key.",
+    "files": {
+      "town.ogg": "safe hubs (village, shops)",
+      "explore.ogg": "overworld / forest / caves exploration",
+      "combat.ogg": "standard combat",
+      "boss.ogg": "boss fights",
+      "victory.ogg": "ending / triumph"
+    }
+  },
+  "fonts": {
+    "dir": "assets/fonts",
+    "files": {
+      "heading.ttf": "display font for titles/headers (e.g. Cinzel, IM Fell). Optional.",
+      "body.ttf": "readable body font (e.g. EB Garamond, Alegreya). Optional."
+    }
+  },
+  "free_cc0_sources": [
+    "https://kenney.nl/assets  (SFX + UI, CC0)",
+    "https://opengameart.org  (art + music, check license per asset)",
+    "https://freesound.org  (SFX, check license)",
+    "https://fonts.google.com  (Cinzel, EB Garamond, Alegreya — OFL)",
+    "https://itch.io/game-assets/free  (many CC0 fantasy packs)"
+  ]
+}

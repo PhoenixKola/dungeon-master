@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE / local tooling
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Game saves are personal data -- but keep the folder itself, the game
+# expects it to exist and writes into it.
+saves/*.json
+!saves/.gitkeep
+
+# PyInstaller writes <name>.spec next to the build. buildozer.spec is *source*
+# -- the Android build config -- and must be tracked.
+*.spec
+!buildozer.spec
+
+# Pytest
+.pytest_cache/
+
+# Distribution
+*.exe
+*.msi
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Buildozer / python-for-android build output (many GB)
+.buildozer/
+bin/
+
+# Generated preview sheet from tools/generate_portraits.py
+tools/_portrait_sheet.png

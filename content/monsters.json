@@ -1,0 +1,394 @@
+{
+  "goblin": {
+    "name": "Goblin",
+    "hp": 11,
+    "attack": 3,
+    "gold_drop": [
+      1,
+      4
+    ],
+    "loot_table": [
+      "forest_herb",
+      "potion",
+      "goblin_ear"
+    ],
+    "xp_reward": 8,
+    "skill_name": "Dirty Stab",
+    "skill_chance": 0.25,
+    "skill_damage_bonus": 2,
+    "skill_heal": 0,
+    "ai_tag": "normal",
+    "skill_cooldown": 2,
+    "dodge": 0.03
+  },
+  "wolf": {
+    "name": "Wolf",
+    "hp": 13,
+    "attack": 4,
+    "gold_drop": [
+      0,
+      2
+    ],
+    "loot_table": [
+      "forest_herb",
+      "wolf_pelt"
+    ],
+    "xp_reward": 9,
+    "skill_name": "Savage Leap",
+    "skill_chance": 0.2,
+    "skill_damage_bonus": 2,
+    "skill_heal": 0,
+    "ai_tag": "aggressive",
+    "skill_cooldown": 2,
+    "dodge": 0.06,
+    "accuracy": 0.9
+  },
+  "cave_bat": {
+    "name": "Cave Bat",
+    "hp": 8,
+    "attack": 3,
+    "gold_drop": [
+      0,
+      1
+    ],
+    "loot_table": [
+      "forest_herb"
+    ],
+    "xp_reward": 6,
+    "skill_name": "Wing Buffet",
+    "skill_chance": 0.2,
+    "skill_damage_bonus": 1,
+    "skill_heal": 0,
+    "ai_tag": "swarm",
+    "skill_cooldown": 2,
+    "dodge": 0.12
+  },
+  "skeleton": {
+    "name": "Skeleton",
+    "hp": 14,
+    "attack": 4,
+    "gold_drop": [
+      2,
+      5
+    ],
+    "loot_table": [
+      "potion",
+      "iron_sword"
+    ],
+    "xp_reward": 10,
+    "skill_name": "Bone Rattle",
+    "skill_chance": 0.2,
+    "skill_damage_bonus": 2,
+    "skill_heal": 0,
+    "ai_tag": "undead",
+    "skill_cooldown": 2,
+    "defense": 1
+  },
+  "shadow_spider": {
+    "name": "Shadow Spider",
+    "hp": 10,
+    "attack": 5,
+    "gold_drop": [
+      1,
+      3
+    ],
+    "loot_table": [
+      "forest_herb",
+      "smoke_bomb"
+    ],
+    "xp_reward": 9,
+    "skill_name": "Venomous Bite",
+    "skill_chance": 0.3,
+    "skill_damage_bonus": 3,
+    "skill_heal": 0,
+    "ai_tag": "normal",
+    "skill_cooldown": 2,
+    "dodge": 0.06
+  },
+  "goblin_chief": {
+    "name": "Goblin Chief",
+    "hp": 22,
+    "attack": 5,
+    "gold_drop": [
+      6,
+      12
+    ],
+    "loot_table": [
+      "potion",
+      "mana_tonic",
+      "steel_blade"
+    ],
+    "xp_reward": 20,
+    "skill_name": "War Cry",
+    "skill_chance": 0.3,
+    "skill_damage_bonus": 3,
+    "skill_heal": 0,
+    "ai_tag": "leader",
+    "skill_cooldown": 2,
+    "telegraph": true,
+    "defense": 1,
+    "accuracy": 0.88
+  },
+  "cave_troll": {
+    "name": "Cave Troll",
+    "hp": 28,
+    "attack": 6,
+    "gold_drop": [
+      5,
+      10
+    ],
+    "loot_table": [
+      "greater_potion",
+      "chain_mail"
+    ],
+    "xp_reward": 18,
+    "skill_name": "Smash",
+    "skill_chance": 0.25,
+    "skill_damage_bonus": 4,
+    "skill_heal": 2,
+    "ai_tag": "brute",
+    "skill_cooldown": 2,
+    "telegraph": true,
+    "defense": 2,
+    "accuracy": 0.88
+  },
+  "moon_guardian": {
+    "name": "Moon Guardian",
+    "hp": 58,
+    "attack": 9,
+    "gold_drop": [
+      35,
+      60
+    ],
+    "loot_table": [
+      "greater_potion",
+      "guardian_amulet"
+    ],
+    "xp_reward": 70,
+    "skill_name": "Moon Pulse",
+    "skill_chance": 0.4,
+    "skill_damage_bonus": 5,
+    "skill_heal": 5,
+    "ai_tag": "boss",
+    "skill_cooldown": 2,
+    "telegraph": true,
+    "defense": 3,
+    "accuracy": 0.94,
+    "enrage_threshold": 0.45,
+    "enrage_bonus": 4,
+    "crit_chance": 0.1
+  },
+  "giant_rat": {
+    "name": "Giant Rat",
+    "hp": 7,
+    "attack": 2,
+    "gold_drop": [
+      0,
+      2
+    ],
+    "loot_table": [
+      "forest_herb"
+    ],
+    "xp_reward": 5,
+    "skill_name": "Gnaw",
+    "skill_chance": 0.15,
+    "skill_damage_bonus": 1,
+    "skill_heal": 0,
+    "ai_tag": "swarm",
+    "skill_cooldown": 3,
+    "dodge": 0.1
+  },
+  "bandit_thug": {
+    "name": "Bandit Thug",
+    "hp": 16,
+    "attack": 5,
+    "gold_drop": [
+      4,
+      9
+    ],
+    "loot_table": [
+      "potion",
+      "iron_sword",
+      "smoke_bomb"
+    ],
+    "xp_reward": 12,
+    "skill_name": "Cheap Shot",
+    "skill_chance": 0.25,
+    "skill_damage_bonus": 3,
+    "skill_heal": 0,
+    "ai_tag": "aggressive",
+    "skill_cooldown": 2,
+    "dodge": 0.04,
+    "accuracy": 0.9
+  },
+  "frost_wraith": {
+    "name": "Frost Wraith",
+    "hp": 20,
+    "attack": 6,
+    "gold_drop": [
+      3,
+      8
+    ],
+    "loot_table": [
+      "frost_essence",
+      "mana_tonic",
+      "greater_potion"
+    ],
+    "xp_reward": 16,
+    "skill_name": "Freezing Touch",
+    "skill_chance": 0.3,
+    "skill_damage_bonus": 3,
+    "skill_heal": 0,
+    "ai_tag": "undead",
+    "skill_cooldown": 2,
+    "defense": 1,
+    "dodge": 0.04
+  },
+  "frost_warden": {
+    "name": "Frost Warden",
+    "hp": 34,
+    "attack": 7,
+    "gold_drop": [
+      12,
+      22
+    ],
+    "loot_table": [
+      "frost_brand",
+      "greater_potion"
+    ],
+    "xp_reward": 30,
+    "skill_name": "Glacial Slam",
+    "skill_chance": 0.35,
+    "skill_damage_bonus": 4,
+    "skill_heal": 3,
+    "ai_tag": "boss",
+    "skill_cooldown": 2,
+    "telegraph": true,
+    "defense": 2,
+    "accuracy": 0.92,
+    "enrage_threshold": 0.35,
+    "enrage_bonus": 3,
+    "crit_chance": 0.08,
+    "guaranteed_drop": "frost_essence",
+    "drop_message": "The Warden's heart survives it: a shard of bound cold, still humming. The hermit at the moonwell would know what to do with this."
+  },
+  "bog_lurker": {
+    "name": "Bog Lurker",
+    "hp": 18,
+    "attack": 5,
+    "xp_reward": 12,
+    "gold_drop": [
+      4,
+      10
+    ],
+    "loot_table": [
+      "forest_herb",
+      "witchbloom",
+      "potion"
+    ],
+    "skill_name": "Drag Under",
+    "skill_chance": 0.3,
+    "skill_damage_bonus": 3,
+    "skill_heal": 0,
+    "ai_tag": "brute",
+    "defense": 1,
+    "dodge": 0.0,
+    "accuracy": 0.85,
+    "skill_cooldown": 2,
+    "telegraph": true
+  },
+  "marsh_wisp": {
+    "name": "Marsh Wisp",
+    "hp": 9,
+    "attack": 4,
+    "xp_reward": 8,
+    "gold_drop": [
+      2,
+      6
+    ],
+    "loot_table": [
+      "mana_tonic"
+    ],
+    "skill_name": "Soul Spark",
+    "skill_chance": 0.35,
+    "skill_damage_bonus": 2,
+    "skill_heal": 0,
+    "ai_tag": "caster",
+    "dodge": 0.18,
+    "accuracy": 0.9,
+    "skill_cooldown": 2,
+    "crit_chance": 0.08
+  },
+  "crypt_shade": {
+    "name": "Crypt Shade",
+    "hp": 16,
+    "attack": 6,
+    "xp_reward": 14,
+    "gold_drop": [
+      5,
+      12
+    ],
+    "loot_table": [
+      "mana_tonic",
+      "greater_potion"
+    ],
+    "skill_name": "Chilling Grasp",
+    "skill_chance": 0.3,
+    "skill_damage_bonus": 3,
+    "skill_heal": 0,
+    "ai_tag": "undead",
+    "defense": 1,
+    "dodge": 0.12,
+    "accuracy": 0.88,
+    "skill_cooldown": 2
+  },
+  "drowned_king": {
+    "name": "Vorlag, the Drowned King",
+    "hp": 42,
+    "attack": 8,
+    "xp_reward": 60,
+    "gold_drop": [
+      30,
+      55
+    ],
+    "loot_table": [
+      "royal_scepter"
+    ],
+    "skill_name": "Tide of the Grave",
+    "skill_chance": 0.4,
+    "skill_damage_bonus": 5,
+    "skill_heal": 4,
+    "ai_tag": "boss",
+    "defense": 2,
+    "accuracy": 0.92,
+    "skill_cooldown": 2,
+    "telegraph": true,
+    "enrage_threshold": 0.4,
+    "enrage_bonus": 3,
+    "crit_chance": 0.08,
+    "guaranteed_drop": "rusted_crown",
+    "drop_message": "The Drowned King's rusted crown clatters from his brow. Grissel wanted this... but the priest at the shrine might too."
+  },
+  "moon_warden": {
+    "name": "Moon Warden",
+    "hp": 18,
+    "attack": 6,
+    "xp_reward": 15,
+    "gold_drop": [
+      4,
+      10
+    ],
+    "loot_table": [
+      "mana_tonic"
+    ],
+    "skill_name": "Lunar Lance",
+    "skill_chance": 0.3,
+    "skill_damage_bonus": 3,
+    "skill_heal": 0,
+    "ai_tag": "caster",
+    "skill_cooldown": 2,
+    "defense": 1,
+    "dodge": 0.1,
+    "accuracy": 0.9
+  }
+}

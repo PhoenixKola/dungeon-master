@@ -1,0 +1,37 @@
+{
+  "moon_relic": {
+    "title": "The Moon Relic",
+    "intro": "The Moon Relic was stolen from the old shrine and taken into the caves. Bring it back, and the village might survive the gathering darkness.",
+    "objective": "Find the Moon Key, open the Ancient Gate, and decide the fate of the Moon Relic.",
+    "endings": [
+      "Return it to the priest (Hero Ending).",
+      "Sell it to Captain Vex (Greed Ending).",
+      "Use it for yourself in the Ancient Chamber (Power Ending)."
+    ]
+  },
+  "spider_hunt": {
+    "title": "The Spider Problem",
+    "intro": "Giant spiders have infested a hollow north of the misty grove. Captain Vex will pay a bounty if they're cleared.",
+    "objective": "Defeat the spiders in Spider Hollow, then claim the bounty from Captain Vex.",
+    "endings": [
+      "Clear Spider Hollow and collect the bounty from Vex."
+    ]
+  },
+  "frostfall": {
+    "title": "The Creeping Cold",
+    "intro": "An unnatural frost spreads from the caves west of the misty grove. Something ancient guards its heart.",
+    "objective": "Brave the Frostfall Cave and defeat the Frost Warden in its depths.",
+    "endings": [
+      "Slay the Frost Warden and claim the Frost Brand."
+    ]
+  },
+  "the_drowned_king": {
+    "title": "The Drowned King",
+    "intro": "Grissel the Bog Witch wants the crown of Vorlag, the Drowned King, who stirs beneath the sunken crypt.",
+    "objective": "Defeat Vorlag in the Crypt Depths and decide who receives his crown.",
+    "endings": [
+      "Give the crown to Grissel for her dark reward.",
+      "Give the crown to the priest to lay the king's soul to rest."
+    ]
+  }
+}

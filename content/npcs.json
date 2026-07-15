@@ -1,0 +1,74 @@
+{
+  "elder": {
+    "name": "Elder Rowan",
+    "dialogue": "The village needs a brave soul. The cave does not wait forever, and neither does our hope.",
+    "shop": []
+  },
+  "merchant": {
+    "name": "Mira the Merchant",
+    "dialogue": "A good bag is better than a brave speech. Buy wisely and you might live long enough to spend it.",
+    "shop": [
+      "potion",
+      "greater_potion",
+      "mana_tonic",
+      "greater_mana_tonic",
+      "elixir",
+      "antidote",
+      "throwing_knife",
+      "fire_bomb",
+      "venom_vial",
+      "iron_sword",
+      "steel_blade",
+      "shadow_dagger",
+      "arcane_staff",
+      "leather_armor",
+      "chain_mail",
+      "shadow_cloak",
+      "mage_robe",
+      "moon_ring",
+      "lucky_charm",
+      "ring_of_vigor",
+      "smoke_bomb"
+    ]
+  },
+  "blacksmith": {
+    "name": "Bram the Smith",
+    "dialogue": "Steel doesn't lie, friend. Bring me coin and I'll send you out with something that bites back.",
+    "shop": [
+      "iron_sword",
+      "steel_blade",
+      "war_axe",
+      "assassins_kiss",
+      "chain_mail",
+      "plate_armor",
+      "lucky_charm",
+      "band_of_focus"
+    ]
+  },
+  "priest": {
+    "name": "Priest Halden",
+    "dialogue": "The shrine still remembers the moon. Some powers should be returned, not owned. Bring the relic home.",
+    "shop": []
+  },
+  "hermit": {
+    "name": "The Hermit",
+    "dialogue": "You carry a heavy light, traveler. Not every burden must be wielded or sold. Some are meant to be set down.",
+    "shop": []
+  },
+  "bandit": {
+    "name": "Captain Vex",
+    "dialogue": "Everything has a price. Even holy things. Especially holy things.",
+    "shop": []
+  },
+  "grissel": {
+    "name": "Grissel the Bog Witch",
+    "dialogue": "The hut door opens before you knock. \"Bones and moonlight, a visitor. Buy something, or bring me something dead. Preferably both.\"",
+    "shop": [
+      "witchbloom",
+      "potion",
+      "mana_tonic",
+      "venom_blade",
+      "mirewalkers"
+    ]
+  }
+}

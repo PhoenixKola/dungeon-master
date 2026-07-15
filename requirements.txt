@@ -1,0 +1,5 @@
+# Runtime deps for the DESKTOP client. Both are optional: the engine and UI run
+# on the standard library alone, and engine/assets.py degrades gracefully when
+# art/audio are missing (verified by hiding assets/ entirely).
+pygame>=2.5        # sound effects + looping music
+Pillow>=10.0       # scene art / portrait scaling

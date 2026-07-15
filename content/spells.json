@@ -1,0 +1,9 @@
+{
+  "firebolt": {"cost": 4, "element": "fire", "desc": "Firebolt (4 mana): single-target fire damage"},
+  "heal": {"cost": 5, "element": "holy", "desc": "Heal (5 mana): restore HP"},
+  "chain_lightning": {"cost": 8, "element": "lightning", "desc": "Chain Lightning (8 mana): hit all enemies"},
+  "ignite": {"cost": 3, "element": "fire", "desc": "Ignite (3 mana): burn an enemy for damage over time"},
+  "frost_shard": {"cost": 5, "element": "frost", "desc": "Frost Shard (5 mana): damage and chill a foe, weakening its attacks"},
+  "life_drain": {"cost": 6, "element": "shadow", "desc": "Life Drain (6 mana): damage a foe and heal yourself for part of it"},
+  "arcane_barrier": {"cost": 4, "element": "arcane", "desc": "Arcane Barrier (4 mana): shield yourself for 3 turns and gain regeneration"}
+}

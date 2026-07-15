@@ -1,0 +1,4 @@
+# Runtime deps for the MOBILE (Kivy) client. Install these instead of
+# requirements.txt when running `python main.py --mobile`.
+kivy>=2.3
+Pillow>=10.0       # generated scene art / portraits

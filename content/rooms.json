@@ -1,0 +1,450 @@
+{
+  "village_square": {
+    "name": "Village Square",
+    "description": "A cold fountain stands in the square. The village elder waits by the well while Mira's stall glows to the east.",
+    "exits": {
+      "north": "forest_path",
+      "east": "merchant_shop",
+      "west": "old_bridge",
+      "south": "smithy"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": "elder",
+    "enemy_ids": [],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "merchant_shop": {
+    "name": "Merchant Shop",
+    "description": "Shelves groan under dusty supplies. Mira watches every customer with the smile of someone who never loses a coin.",
+    "exits": {
+      "west": "village_square"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": "merchant",
+    "enemy_ids": [],
+    "event_chance": 0.12,
+    "random_monsters": []
+  },
+  "forest_path": {
+    "name": "Forest Path",
+    "description": "Tall pines bend overhead and roots twist across the path like sleeping snakes. The air smells of moss and rain.",
+    "exits": {
+      "south": "village_square",
+      "north": "cave_entrance",
+      "east": "watchtower_ruins",
+      "west": "misty_grove"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "forest_herb"
+    ],
+    "npc_id": null,
+    "enemy_ids": [],
+    "event_chance": 0.35,
+    "random_monsters": [
+      "wolf",
+      "goblin"
+    ]
+  },
+  "misty_grove": {
+    "name": "Misty Grove",
+    "description": "Thick fog rolls between ancient trees. Strange mushrooms glow faintly at their roots. Something watches from deeper in the mist.",
+    "exits": {
+      "east": "forest_path",
+      "north": "spider_hollow",
+      "west": "frostfall_cave"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "forest_herb",
+      "mana_tonic"
+    ],
+    "npc_id": null,
+    "enemy_ids": [],
+    "event_chance": 0.4,
+    "random_monsters": [
+      "wolf",
+      "shadow_spider"
+    ]
+  },
+  "spider_hollow": {
+    "name": "Spider Hollow",
+    "description": "Webs thick as rope stretch between dead trees. Egg sacs hang like lanterns. The ground crunches with old bones.",
+    "exits": {
+      "south": "misty_grove"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "smoke_bomb"
+    ],
+    "npc_id": null,
+    "enemy_ids": [
+      "shadow_spider",
+      "shadow_spider"
+    ],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "old_bridge": {
+    "name": "Old Bridge",
+    "description": "A cracked bridge crosses a narrow ravine. A rusted lever sits half-buried in the woodwork. The wind howls below.",
+    "exits": {
+      "east": "village_square",
+      "west": "watchtower_ruins",
+      "south": "abandoned_shrine"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": null,
+    "enemy_ids": [],
+    "event_chance": 0.2,
+    "random_monsters": [
+      "wolf"
+    ]
+  },
+  "abandoned_shrine": {
+    "name": "Abandoned Shrine",
+    "description": "Broken pillars ring a moon-carved altar. A priest tends dead candles and whispers prayers to the fading moon.",
+    "exits": {
+      "north": "old_bridge",
+      "east": "cave_entrance",
+      "south": "moonwell",
+      "west": "blighted_marsh"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "potion",
+      "mana_tonic"
+    ],
+    "npc_id": "priest",
+    "enemy_ids": [],
+    "event_chance": 0.15,
+    "random_monsters": []
+  },
+  "watchtower_ruins": {
+    "name": "Watchtower Ruins",
+    "description": "The broken watchtower leans over the hill. Captain Vex watches the roads from the rubble with a predator's grin.",
+    "exits": {
+      "west": "forest_path",
+      "east": "old_bridge"
+    },
+    "hidden_exits": {
+      "north": "watchtower_cellar"
+    },
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": "bandit",
+    "enemy_ids": [],
+    "event_chance": 0.18,
+    "random_monsters": [
+      "bandit_thug"
+    ]
+  },
+  "watchtower_cellar": {
+    "name": "Watchtower Cellar",
+    "description": "A hidden cellar beneath the tower holds moldy crates, a half-rotted chest, and forgotten treasures covered in dust.",
+    "exits": {
+      "south": "watchtower_ruins"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "iron_sword",
+      "chain_charm",
+      "old_map"
+    ],
+    "npc_id": null,
+    "enemy_ids": [
+      "goblin",
+      "goblin"
+    ],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "cave_entrance": {
+    "name": "Cave Entrance",
+    "description": "A jagged mouth opens in the hillside. Cold air pours from the darkness carrying the smell of wet stone and old ash.",
+    "exits": {
+      "south": "forest_path",
+      "west": "abandoned_shrine",
+      "east": "dark_tunnel"
+    },
+    "hidden_exits": {
+      "north": "old_bridge"
+    },
+    "exit_requirements": {
+      "north": "bridge_shortcut"
+    },
+    "items": [],
+    "npc_id": null,
+    "enemy_ids": [],
+    "event_chance": 0.3,
+    "random_monsters": [
+      "cave_bat"
+    ]
+  },
+  "dark_tunnel": {
+    "name": "Dark Tunnel",
+    "description": "The tunnel narrows into a damp throat of rock. Your footsteps echo ahead as if something deeper answers them.",
+    "exits": {
+      "west": "cave_entrance",
+      "east": "goblin_nest",
+      "north": "ancient_gate",
+      "south": "troll_den"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": null,
+    "enemy_ids": [],
+    "event_chance": 0.35,
+    "random_monsters": [
+      "cave_bat",
+      "goblin",
+      "skeleton",
+      "giant_rat"
+    ]
+  },
+  "troll_den": {
+    "name": "Troll Den",
+    "description": "A foul-smelling chamber littered with bones and rusted weapons. Something large lives here.",
+    "exits": {
+      "north": "dark_tunnel"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "greater_potion"
+    ],
+    "npc_id": null,
+    "enemy_ids": [
+      "cave_troll"
+    ],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "goblin_nest": {
+    "name": "Goblin Nest",
+    "description": "Fire pits smoke beneath crude banners. Bones and scraps of armor litter the floor around a raised stone seat.",
+    "exits": {
+      "west": "dark_tunnel"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "potion"
+    ],
+    "npc_id": null,
+    "enemy_ids": [
+      "goblin_chief",
+      "goblin"
+    ],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "ancient_gate": {
+    "name": "Ancient Gate",
+    "description": "A moon-etched seal blocks the final chamber. A keyhole in the center pulses with silver light.",
+    "exits": {
+      "south": "dark_tunnel",
+      "north": "ancient_chamber"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {
+      "north": "moon_key"
+    },
+    "items": [],
+    "npc_id": null,
+    "enemy_ids": [],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "ancient_chamber": {
+    "name": "Ancient Chamber",
+    "description": "Moonlight spills through a crack in the ceiling onto a black pedestal. The Moon Relic floats above it, guarded by ancient horrors.",
+    "exits": {
+      "south": "ancient_gate"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "moon_relic"
+    ],
+    "npc_id": null,
+    "enemy_ids": [
+      "moon_guardian",
+      "moon_warden",
+      "moon_warden"
+    ],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "smithy": {
+    "name": "The Smithy",
+    "description": "Heat rolls from a roaring forge. Bram the blacksmith hammers a glowing blade, sparks dancing across a floor black with soot.",
+    "exits": {
+      "north": "village_square"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": "blacksmith",
+    "enemy_ids": [],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "moonwell": {
+    "name": "The Moonwell",
+    "description": "A still pool mirrors the sky in a clearing untouched by the valley's decay. An old hermit sits at the water's edge, unsurprised to see you.",
+    "exits": {
+      "north": "abandoned_shrine"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "elixir"
+    ],
+    "npc_id": "hermit",
+    "enemy_ids": [],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "frostfall_cave": {
+    "name": "Frostfall Cave",
+    "description": "Your breath fogs the air. Sheets of blue ice climb the walls and the silence is broken only by the drip of meltwater and a low, cold moan.",
+    "exits": {
+      "east": "misty_grove",
+      "north": "frostfall_depths"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "mana_tonic"
+    ],
+    "npc_id": null,
+    "enemy_ids": [
+      "frost_wraith",
+      "frost_wraith"
+    ],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "frostfall_depths": {
+    "name": "Frostfall Depths",
+    "description": "The cave opens into a glittering vault of ice. At its heart, a towering warden of frost stirs, guarding a blade that glows pale blue.",
+    "exits": {
+      "south": "frostfall_cave"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": null,
+    "enemy_ids": [
+      "frost_warden"
+    ],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "blighted_marsh": {
+    "name": "Blighted Marsh",
+    "description": "Dead trees rise from black water like drowned hands. Pale green lights drift between the reeds, and the air tastes of rot and old magic.",
+    "exits": {
+      "east": "abandoned_shrine",
+      "west": "drowned_causeway",
+      "south": "witch_hut"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "witchbloom"
+    ],
+    "npc_id": null,
+    "enemy_ids": [],
+    "event_chance": 0.3,
+    "random_monsters": [
+      "bog_lurker",
+      "marsh_wisp"
+    ]
+  },
+  "drowned_causeway": {
+    "name": "Drowned Causeway",
+    "description": "The broken spine of an ancient road marches into the swamp, its pillars sunk to their shoulders. Something below the surface follows your steps.",
+    "exits": {
+      "east": "blighted_marsh",
+      "north": "sunken_crypt"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": null,
+    "enemy_ids": [
+      "bog_lurker"
+    ],
+    "event_chance": 0.25,
+    "random_monsters": [
+      "bog_lurker",
+      "crypt_shade"
+    ]
+  },
+  "witch_hut": {
+    "name": "Grissel's Hut",
+    "description": "A crooked hut squats on stilts above the bog, its single window glowing witch-light green. Bundles of herbs and less nameable things sway from the eaves.",
+    "exits": {
+      "north": "blighted_marsh"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": "grissel",
+    "enemy_ids": [],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "sunken_crypt": {
+    "name": "Sunken Crypt",
+    "description": "Water sheets down the walls of a burial hall half-swallowed by the marsh. Coffin lids stand open. Whatever slept here is awake.",
+    "exits": {
+      "south": "drowned_causeway",
+      "north": "crypt_depths"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [
+      "greater_potion"
+    ],
+    "npc_id": null,
+    "enemy_ids": [
+      "crypt_shade",
+      "skeleton"
+    ],
+    "event_chance": 0.0,
+    "random_monsters": []
+  },
+  "crypt_depths": {
+    "name": "Crypt Depths",
+    "description": "At the bottom of the drowned barrow a throne of black stone rises from the water. Upon it sits a crowned corpse - and its eyes are open.",
+    "exits": {
+      "south": "sunken_crypt"
+    },
+    "hidden_exits": {},
+    "exit_requirements": {},
+    "items": [],
+    "npc_id": null,
+    "enemy_ids": [
+      "drowned_king",
+      "crypt_shade"
+    ],
+    "event_chance": 0.0,
+    "random_monsters": []
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "elder": [
+    {
+      "key": "quest",
+      "label": "Ask about the relic",
+      "response": "Elder Rowan tells you the relic lies beyond the caves. The goblins guard the only key. Head north through the forest.",
+      "effect": "start_quest"
+    },
+    {
+      "key": "rumors",
+      "label": "Ask about rumors",
+      "response": "The elder says goblins have been carrying a crescent key deeper into the hills. Also, strange spiders appeared west of the forest recently."
+    },
+    {
+      "key": "advice",
+      "label": "Ask for advice",
+      "response": "Visit Mira for supplies, seek the priest's blessing, and beware of Captain Vex. Not everyone here wants the relic returned."
+    }
+  ],
+  "merchant": [
+    {
+      "key": "trade",
+      "label": "Open trade",
+      "response": "Mira lays out her goods and watches your purse closely. Browse the shop panel to buy items."
+    },
+    {
+      "key": "discount",
+      "label": "Negotiate a discount",
+      "response": "Mira laughs, then grudgingly agrees to a temporary 20% discount. Do not waste it.",
+      "effect": "discount"
+    },
+    {
+      "key": "rumors",
+      "label": "Ask about local gossip",
+      "response": "Mira leans close. Captain Vex knows more about the ruins than he admits. And something foul moved into the misty grove west of here."
+    }
+  ],
+  "blacksmith": [
+    {
+      "key": "trade",
+      "label": "Browse the forge's wares",
+      "response": "Bram waves a soot-stained hand at his racks of steel. Browse the shop panel to buy."
+    },
+    {
+      "key": "reforge",
+      "label": "Reforge my weapon (25 gold)",
+      "response": "Bram takes your blade to the anvil and rings it like a bell.",
+      "effect": "upgrade_weapon",
+      "cost": 25
+    },
+    {
+      "key": "lore",
+      "label": "Ask about the valley",
+      "response": "Bram lowers his voice. The cold in the western caves isn't natural. Something old woke up down there, and it's been creeping closer ever since the relic was stolen."
+    }
+  ],
+  "hermit": [
+    {
+      "key": "wisdom",
+      "label": "Ask who he is",
+      "response": "The Hermit only smiles. \"A keeper of quiet things. I tended this well before the shrine, before the village, before the moon turned its face away.\""
+    },
+    {
+      "key": "teach",
+      "label": "Ask to learn the old ways",
+      "response": "The Hermit traces a sigil in the still water. \"Take and give in equal measure,\" he says.",
+      "effect": "learn_spell",
+      "spell": "life_drain"
+    },
+    {
+      "key": "ward",
+      "label": "Ask for a protective ward",
+      "response": "He breathes a word over the pool and the air around you thickens. \"A barrier, for when the cold finds you.\"",
+      "effect": "learn_spell",
+      "spell": "arcane_barrier"
+    },
+    {
+      "key": "forge_blade",
+      "label": "Show him the frost essence",
+      "response": "The hermit turns the shard over once, then lowers it into the well. The water does not ripple -- it rings. He lifts out a blade of pale light and lays it in your hands.",
+      "effect": "forge_moon_blade"
+    },
+    {
+      "key": "cleanse",
+      "label": "Offer the Moon Relic to the well",
+      "response": "The Hermit rises slowly and gestures to the silent water.",
+      "effect": "cleanse_ending"
+    }
+  ],
+  "priest": [
+    {
+      "key": "blessing",
+      "label": "Ask for a blessing",
+      "response": "Priest Halden blesses your path with a calm silver light. You feel protected.",
+      "effect": "blessing"
+    },
+    {
+      "key": "teach",
+      "label": "Ask about forbidden magic",
+      "response": "The priest murmurs a risky incantation used only in desperate times. Power crackles in the air.",
+      "effect": "learn_spell"
+    },
+    {
+      "key": "relic",
+      "label": "Offer the Moon Relic",
+      "response": "Priest Halden reaches out for the relic with reverence. The shrine glows.",
+      "effect": "hero_ending"
+    },
+    {
+      "key": "crown",
+      "label": "Give him the Rusted Crown",
+      "response": "The priest lays the crown upon the altar and bows his head.",
+      "effect": "crown_priest"
+    }
+  ],
+  "bandit": [
+    {
+      "key": "price",
+      "label": "Ask what the relic is worth",
+      "response": "Captain Vex grins. The right buyer would drown you in gold. Sixty coins, minimum. Bring it to me."
+    },
+    {
+      "key": "cellar",
+      "label": "Ask about the tower ruins",
+      "response": "Vex hints there is more under the tower than broken stone. Search the watchtower carefully.",
+      "effect": "clue_cellar"
+    },
+    {
+      "key": "deal",
+      "label": "Sell the Moon Relic",
+      "response": "Captain Vex extends a gloved hand for the relic. Gold changes hands.",
+      "effect": "greed_ending"
+    },
+    {
+      "key": "spiders",
+      "label": "Ask about the spiders",
+      "response": "Vex shrugs. Giant spiders moved into a hollow north of the misty grove. Good loot if you survive, I hear. Clear them and I'll make it worth your while."
+    },
+    {
+      "key": "bounty",
+      "label": "Claim the spider bounty",
+      "response": "Vex raises an eyebrow.",
+      "effect": "bounty"
+    }
+  ],
+  "grissel": [
+    {
+      "key": "mire",
+      "label": "Ask about the marsh",
+      "response": "\"The Mire swallowed a kingdom once. Roads, bells, kings and all. The water remembers better than the land does - that's why the dead here don't stay put.\""
+    },
+    {
+      "key": "king",
+      "label": "Ask about the Drowned King",
+      "response": "Grissel's eyes gleam. \"Vorlag. Proud thing, even rotting. He sits his throne in the crypt north of the old causeway. Bring me his crown and I'll pay you in more than gold.\"",
+      "effect": "start_mire_quest"
+    },
+    {
+      "key": "crown",
+      "label": "Give her the Rusted Crown",
+      "response": "Grissel turns the crown over in her long fingers, whispering to it.",
+      "effect": "crown_witch"
+    }
+  ]
+}

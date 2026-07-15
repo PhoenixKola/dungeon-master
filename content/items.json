@@ -1,0 +1,410 @@
+{
+  "potion": {
+    "name": "Potion",
+    "type": "consumable",
+    "heal": 12,
+    "price": 8,
+    "rarity": "common",
+    "description": "A red glass vial that restores health."
+  },
+  "greater_potion": {
+    "name": "Greater Potion",
+    "type": "consumable",
+    "heal": 25,
+    "price": 18,
+    "rarity": "uncommon",
+    "description": "A large crimson flask. Restores significant health."
+  },
+  "mana_tonic": {
+    "name": "Mana Tonic",
+    "type": "consumable",
+    "heal": 0,
+    "mana_restore": 8,
+    "price": 10,
+    "rarity": "common",
+    "description": "A crackling blue tonic that restores mana."
+  },
+  "elixir": {
+    "name": "Elixir",
+    "type": "consumable",
+    "heal": 15,
+    "mana_restore": 10,
+    "price": 22,
+    "rarity": "uncommon",
+    "description": "A swirling purple brew that restores both HP and mana."
+  },
+  "forest_herb": {
+    "name": "Forest Herb",
+    "type": "consumable",
+    "heal": 5,
+    "price": 0,
+    "rarity": "common",
+    "description": "A sharp-smelling herb that restores a little health."
+  },
+  "smoke_bomb": {
+    "name": "Smoke Bomb",
+    "type": "consumable",
+    "heal": 0,
+    "effect": "escape",
+    "price": 12,
+    "rarity": "uncommon",
+    "description": "Throw to guarantee escape from combat."
+  },
+  "iron_sword": {
+    "name": "Iron Sword",
+    "type": "equipment",
+    "slot": "weapon",
+    "attack_bonus": 2,
+    "price": 20,
+    "rarity": "common",
+    "description": "A plain but reliable blade."
+  },
+  "steel_blade": {
+    "name": "Steel Blade",
+    "type": "equipment",
+    "slot": "weapon",
+    "attack_bonus": 4,
+    "price": 38,
+    "rarity": "uncommon",
+    "description": "A finely forged steel sword with excellent balance."
+  },
+  "shadow_dagger": {
+    "name": "Shadow Dagger",
+    "type": "equipment",
+    "slot": "weapon",
+    "attack_bonus": 3,
+    "price": 30,
+    "rarity": "uncommon",
+    "description": "A dark-bladed dagger favored by rogues. Enhances critical strikes.",
+    "crit_bonus": 0.08
+  },
+  "arcane_staff": {
+    "name": "Arcane Staff",
+    "type": "equipment",
+    "slot": "weapon",
+    "attack_bonus": 2,
+    "mana_bonus": 5,
+    "price": 35,
+    "rarity": "uncommon",
+    "description": "A staff crackling with residual magic. Boosts mana capacity."
+  },
+  "moon_blade": {
+    "name": "Moon Blade",
+    "type": "equipment",
+    "slot": "weapon",
+    "attack_bonus": 6,
+    "price": 0,
+    "rarity": "rare",
+    "description": "A luminous blade the hermit drew from the moonwell, quenched in bound cold. It never dulls.",
+    "crit_bonus": 0.06,
+    "value": 110
+  },
+  "leather_armor": {
+    "name": "Leather Armor",
+    "type": "equipment",
+    "slot": "armor",
+    "hp_bonus": 6,
+    "defense_bonus": 1,
+    "price": 18,
+    "rarity": "common",
+    "description": "Light armor reinforced with boiled leather.",
+    "dodge_bonus": 0.02
+  },
+  "chain_mail": {
+    "name": "Chain Mail",
+    "type": "equipment",
+    "slot": "armor",
+    "hp_bonus": 10,
+    "defense_bonus": 2,
+    "price": 32,
+    "rarity": "uncommon",
+    "description": "Interlocking metal rings. Good protection."
+  },
+  "shadow_cloak": {
+    "name": "Shadow Cloak",
+    "type": "equipment",
+    "slot": "armor",
+    "hp_bonus": 4,
+    "attack_bonus": 1,
+    "defense_bonus": 1,
+    "price": 28,
+    "rarity": "uncommon",
+    "description": "A dark cloak that enhances stealth and striking power.",
+    "dodge_bonus": 0.06
+  },
+  "moon_ring": {
+    "name": "Moon Ring",
+    "type": "equipment",
+    "slot": "accessory",
+    "mana_bonus": 5,
+    "price": 24,
+    "rarity": "common",
+    "description": "A silver ring that swells the flow of magic."
+  },
+  "lucky_charm": {
+    "name": "Lucky Charm",
+    "type": "equipment",
+    "slot": "accessory",
+    "attack_bonus": 1,
+    "price": 16,
+    "rarity": "common",
+    "description": "A charm that sharpens your instinct in danger.",
+    "crit_bonus": 0.05
+  },
+  "chain_charm": {
+    "name": "Chain Charm",
+    "type": "equipment",
+    "slot": "accessory",
+    "hp_bonus": 5,
+    "mana_bonus": 3,
+    "price": 28,
+    "rarity": "uncommon",
+    "description": "A heavy charm linked with old protective sigils."
+  },
+  "guardian_amulet": {
+    "name": "Guardian Amulet",
+    "type": "equipment",
+    "slot": "accessory",
+    "hp_bonus": 8,
+    "defense_bonus": 1,
+    "price": 0,
+    "rarity": "rare",
+    "description": "An ancient amulet that pulses with protective energy.",
+    "value": 75
+  },
+  "wolf_pelt": {
+    "name": "Wolf Pelt",
+    "type": "consumable",
+    "heal": 0,
+    "price": 5,
+    "rarity": "common",
+    "description": "A thick wolf hide. Can be sold for gold."
+  },
+  "goblin_ear": {
+    "name": "Goblin Ear",
+    "type": "consumable",
+    "heal": 0,
+    "price": 3,
+    "rarity": "common",
+    "description": "Proof of a goblin kill. Has some trade value."
+  },
+  "moon_key": {
+    "name": "Moon Key",
+    "type": "quest",
+    "price": 0,
+    "rarity": "rare",
+    "description": "A crescent-shaped key that opens the sealed Ancient Gate."
+  },
+  "moon_relic": {
+    "name": "Moon Relic",
+    "type": "quest",
+    "price": 0,
+    "rarity": "relic",
+    "description": "An ancient relic filled with pale moonlight. Its fate determines the ending."
+  },
+  "old_map": {
+    "name": "Old Map",
+    "type": "quest",
+    "price": 0,
+    "rarity": "uncommon",
+    "description": "A faded map showing hidden paths near the watchtower."
+  },
+  "antidote": {
+    "name": "Antidote",
+    "type": "consumable",
+    "heal": 0,
+    "effect": "cure",
+    "price": 9,
+    "rarity": "common",
+    "description": "A bitter green draught that purges poison, burns, and weakness."
+  },
+  "throwing_knife": {
+    "name": "Throwing Knife",
+    "type": "consumable",
+    "heal": 0,
+    "effect": "damage",
+    "damage": [
+      5,
+      9
+    ],
+    "price": 7,
+    "rarity": "common",
+    "description": "A balanced blade. Hurl it at a foe for instant damage without ending your turn unscathed."
+  },
+  "fire_bomb": {
+    "name": "Fire Bomb",
+    "type": "consumable",
+    "heal": 0,
+    "effect": "damage",
+    "damage": [
+      9,
+      15
+    ],
+    "price": 16,
+    "rarity": "uncommon",
+    "description": "A clay flask of volatile oil. Throw it to deal heavy damage to a single enemy."
+  },
+  "venom_vial": {
+    "name": "Venom Vial",
+    "type": "consumable",
+    "heal": 0,
+    "effect": "poison_enemy",
+    "price": 11,
+    "rarity": "uncommon",
+    "description": "Coat a foe in slow-acting venom. They take poison damage for several turns."
+  },
+  "greater_mana_tonic": {
+    "name": "Greater Mana Tonic",
+    "type": "consumable",
+    "heal": 0,
+    "mana_restore": 16,
+    "price": 19,
+    "rarity": "uncommon",
+    "description": "A deep sapphire brew that floods the mind with arcane energy."
+  },
+  "war_axe": {
+    "name": "War Axe",
+    "type": "equipment",
+    "slot": "weapon",
+    "attack_bonus": 5,
+    "price": 46,
+    "rarity": "uncommon",
+    "description": "A heavy two-handed axe. Brutal in the right hands."
+  },
+  "frost_brand": {
+    "name": "Frost Brand",
+    "type": "equipment",
+    "slot": "weapon",
+    "attack_bonus": 5,
+    "mana_bonus": 3,
+    "price": 0,
+    "rarity": "rare",
+    "description": "A blade rimed with everlasting frost, pulled from the frostfall depths.",
+    "crit_bonus": 0.05,
+    "value": 85
+  },
+  "assassins_kiss": {
+    "name": "Assassin's Kiss",
+    "type": "equipment",
+    "slot": "weapon",
+    "attack_bonus": 5,
+    "price": 52,
+    "rarity": "rare",
+    "description": "A wickedly thin dagger. Whispers say it never misses a heart.",
+    "crit_bonus": 0.15
+  },
+  "plate_armor": {
+    "name": "Plate Armor",
+    "type": "equipment",
+    "slot": "armor",
+    "hp_bonus": 16,
+    "defense_bonus": 3,
+    "price": 54,
+    "rarity": "rare",
+    "description": "Full forged plate. Heavy, but turns aside all but the hardest blows."
+  },
+  "mage_robe": {
+    "name": "Mage Robe",
+    "type": "equipment",
+    "slot": "armor",
+    "hp_bonus": 5,
+    "mana_bonus": 8,
+    "price": 40,
+    "rarity": "uncommon",
+    "description": "Woven with silver thread that hums with stored magic.",
+    "dodge_bonus": 0.03
+  },
+  "ring_of_vigor": {
+    "name": "Ring of Vigor",
+    "type": "equipment",
+    "slot": "accessory",
+    "hp_bonus": 12,
+    "price": 44,
+    "rarity": "uncommon",
+    "description": "A warm copper ring that steadies the heart and toughens the body."
+  },
+  "band_of_focus": {
+    "name": "Band of Focus",
+    "type": "equipment",
+    "slot": "accessory",
+    "mana_bonus": 8,
+    "attack_bonus": 1,
+    "price": 46,
+    "rarity": "rare",
+    "description": "A thin platinum band that sharpens both spell and strike.",
+    "crit_bonus": 0.05
+  },
+  "frost_essence": {
+    "name": "Frost Essence",
+    "type": "quest",
+    "heal": 0,
+    "price": 9,
+    "rarity": "rare",
+    "description": "A shard of bound cold torn from the Frost Warden. It hums faintly, as if answering something far away."
+  },
+  "witchbloom": {
+    "name": "Witchbloom",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "description": "A luminous marsh flower. Cures ailments and knits flesh.",
+    "heal": 12,
+    "effect": "cure",
+    "value": 14
+  },
+  "venom_blade": {
+    "name": "Venom Blade",
+    "type": "equipment",
+    "slot": "weapon",
+    "rarity": "rare",
+    "description": "A wavy dagger weeping green ichor. Grissel's work, no questions.",
+    "attack_bonus": 4,
+    "crit_bonus": 0.1,
+    "value": 70
+  },
+  "mirewalkers": {
+    "name": "Mirewalkers",
+    "type": "equipment",
+    "slot": "accessory",
+    "rarity": "uncommon",
+    "description": "Waxed boots that never quite touch the ground.",
+    "dodge_bonus": 0.08,
+    "value": 45
+  },
+  "witch_charm": {
+    "name": "Grissel's Charm",
+    "type": "equipment",
+    "slot": "accessory",
+    "rarity": "rare",
+    "description": "A knot of bone, feather and green thread. It hums when danger is near.",
+    "crit_bonus": 0.08,
+    "mana_bonus": 6,
+    "value": 90
+  },
+  "sanctified_band": {
+    "name": "Sanctified Band",
+    "type": "equipment",
+    "slot": "accessory",
+    "rarity": "rare",
+    "description": "A silver circlet blessed at the shrine. Steadies the heart against the dark.",
+    "hp_bonus": 10,
+    "defense_bonus": 1,
+    "value": 90
+  },
+  "rusted_crown": {
+    "name": "Rusted Crown",
+    "type": "quest",
+    "rarity": "relic",
+    "description": "The Drowned King's crown, heavy with salt and old sorrow. Grissel and the priest both want it.",
+    "value": 0
+  },
+  "royal_scepter": {
+    "name": "Royal Scepter",
+    "type": "equipment",
+    "slot": "weapon",
+    "rarity": "legendary",
+    "description": "The Drowned King's scepter of black coral. It remembers being obeyed.",
+    "attack_bonus": 7,
+    "mana_bonus": 4,
+    "value": 150
+  }
+}

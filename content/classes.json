@@ -1,0 +1,199 @@
+{
+  "warrior": {
+    "hp": 40,
+    "attack": 7,
+    "gold": 12,
+    "mana": 0,
+    "defense": 2,
+    "crit_chance": 0.05,
+    "crit_mult": 1.5,
+    "dodge": 0.0,
+    "accuracy": 0.9,
+    "spells": [],
+    "inventory": [
+      "potion",
+      "leather_armor"
+    ],
+    "ability": "Shield Wall",
+    "ability_desc": "Raise your shield, gaining Shielded for 3 turns (reduced damage).",
+    "passive": "Stalwart: starts with armor and gains +1 Defense every level.",
+    "description": "A tough frontline fighter with high HP and defense. Weathers telegraphed heavy hits and outlasts foes.",
+    "level_unlocks": {
+      "2": {
+        "perk": "Ironhide",
+        "detail": "+1 defense",
+        "stats": {
+          "defense": 1
+        },
+        "message": "You gain Ironhide! Your guard hardens (+1 defense)."
+      },
+      "3": {
+        "perk": "Weapon Master",
+        "detail": "+2 attack",
+        "stats": {
+          "attack": 2
+        },
+        "message": "You gain Weapon Master! Your swings bite deeper (+2 attack)."
+      },
+      "4": {
+        "perk": "Battle Scars",
+        "detail": "+8 max HP",
+        "stats": {
+          "max_hp": 8
+        },
+        "message": "You gain Battle Scars! Old wounds toughen you (+8 max HP)."
+      },
+      "5": {
+        "perk": "Unbowed",
+        "detail": "+5% crit, +1 defense",
+        "stats": {
+          "crit_chance": 0.05,
+          "defense": 1
+        },
+        "message": "You gain Unbowed! You strike true even bloodied (+5% crit, +1 defense)."
+      },
+      "6": {
+        "perk": "Titan's Reach",
+        "detail": "+3 attack",
+        "stats": {
+          "attack": 3
+        },
+        "message": "You gain Titan's Reach! (+3 attack)"
+      },
+      "7": {
+        "perk": "Juggernaut",
+        "detail": "+2 defense, +10 max HP",
+        "stats": {
+          "defense": 2,
+          "max_hp": 10
+        },
+        "message": "You gain Juggernaut! Nothing moves you (+2 defense, +10 max HP)."
+      }
+    }
+  },
+  "rogue": {
+    "hp": 32,
+    "attack": 8,
+    "gold": 15,
+    "mana": 0,
+    "defense": 0,
+    "crit_chance": 0.2,
+    "crit_mult": 1.75,
+    "dodge": 0.1,
+    "accuracy": 0.95,
+    "spells": [],
+    "inventory": [
+      "potion",
+      "lucky_charm"
+    ],
+    "ability": "Backstab",
+    "ability_desc": "Strike for massive damage with a greatly increased crit chance.",
+    "passive": "Deadly Precision: high base crit and dodge; better loot chance.",
+    "description": "A fast, precise striker built around critical hits, evasion and loot. Fragile if cornered.",
+    "level_unlocks": {
+      "2": {
+        "perk": "Deadly Precision",
+        "detail": "+5% crit",
+        "stats": {
+          "crit_chance": 0.05
+        },
+        "message": "You gain Deadly Precision! (+5% crit)"
+      },
+      "3": {
+        "perk": "Evasion",
+        "detail": "+6% dodge",
+        "stats": {
+          "dodge": 0.06
+        },
+        "message": "You gain Evasion! You slip aside more easily (+6% dodge)."
+      },
+      "4": {
+        "perk": "Deep Cuts",
+        "detail": "+0.25 crit damage",
+        "stats": {
+          "crit_mult": 0.25
+        },
+        "message": "You gain Deep Cuts! Your crits maim (+0.25 crit damage)."
+      },
+      "5": {
+        "perk": "Cutthroat",
+        "detail": "+2 attack, +5% crit",
+        "stats": {
+          "attack": 2,
+          "crit_chance": 0.05
+        },
+        "message": "You gain Cutthroat! (+2 attack, +5% crit)"
+      },
+      "6": {
+        "perk": "Ghost Step",
+        "detail": "+8% dodge",
+        "stats": {
+          "dodge": 0.08
+        },
+        "message": "You gain Ghost Step! (+8% dodge)"
+      },
+      "7": {
+        "perk": "Assassin",
+        "detail": "+8% crit, +0.25 crit damage",
+        "stats": {
+          "crit_chance": 0.08,
+          "crit_mult": 0.25
+        },
+        "message": "You gain Assassin! The first blow is usually the last (+8% crit, +0.25 crit damage)."
+      }
+    }
+  },
+  "mage": {
+    "hp": 28,
+    "attack": 5,
+    "gold": 10,
+    "mana": 20,
+    "defense": 0,
+    "crit_chance": 0.05,
+    "crit_mult": 1.5,
+    "dodge": 0.05,
+    "accuracy": 0.9,
+    "spells": [
+      "firebolt",
+      "heal"
+    ],
+    "inventory": [
+      "potion",
+      "moon_ring"
+    ],
+    "ability": "Arcane Focus",
+    "ability_desc": "Gain Focused for 3 turns (increased spell damage).",
+    "passive": "Scholar: learns new spells as you level up.",
+    "description": "A versatile spellcaster with powerful magic but a fragile body. Learns a growing arsenal of spells.",
+    "level_unlocks": {
+      "2": {
+        "perk": "Attuned",
+        "detail": "+4 max mana",
+        "stats": {
+          "max_mana": 4
+        },
+        "message": "You gain Attuned! (+4 max mana)"
+      },
+      "3": {
+        "spell": "chain_lightning",
+        "message": "You learn Chain Lightning!"
+      },
+      "4": {
+        "spell": "ignite",
+        "message": "You learn Ignite!"
+      },
+      "5": {
+        "spell": "frost_shard",
+        "message": "You learn Frost Shard!"
+      },
+      "6": {
+        "spell": "life_drain",
+        "message": "You master Life Drain!"
+      },
+      "7": {
+        "spell": "arcane_barrier",
+        "message": "You weave the Arcane Barrier!"
+      }
+    }
+  }
+}
