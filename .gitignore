@@ -1,45 +1,11 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-*.egg-info/
+# Build output
+node_modules/
 dist/
-build/
-*.egg
-
-# Virtual environments
-venv/
-.venv/
-env/
-.env/
-
-# IDE / local tooling
-.vscode/
-.idea/
-.claude/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Game saves are personal data -- but keep the folder itself, the game
-# expects it to exist and writes into it.
-saves/*.json
-!saves/.gitkeep
-
-# PyInstaller writes <name>.spec next to the build. buildozer.spec is *source*
-# -- the Android build config -- and must be tracked.
-*.spec
-!buildozer.spec
-
-# Pytest
-.pytest_cache/
-
-# Distribution
+release/
+.vite/
+coverage/
+*.tsbuildinfo
+/test-results/
 *.exe
 *.msi
 *.apk
@@ -47,9 +13,29 @@ saves/*.json
 *.keystore
 *.jks
 
-# Buildozer / python-for-android build output (many GB)
-.buildozer/
-bin/
+# Full-size generated originals (the game ships public/art)
+art-source/
 
-# Generated preview sheet from tools/generate_portraits.py
+# Saves from the original game are personal data
+saves/*.json
+!saves/.gitkeep
+
+# Old builds kept locally
+bin/
 tools/_portrait_sheet.png
+
+# Python tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# IDE and OS
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

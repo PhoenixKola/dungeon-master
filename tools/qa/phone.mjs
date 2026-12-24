@@ -1,0 +1,16 @@
+// Plays the installed debug app on a running emulator by touch: node tools/qa/phone.mjs <serial> <output folder>
+import { execFileSync } from 'node:child_process';
+import { _android } from 'playwright-core';
+const [serial, out] = process.argv.slice(2); const adb = (...a) => execFileSync(`${process.env.ANDROID_HOME}/platform-tools/adb`, ['-s', serial, ...a], { maxBuffer: 5e7 });
+const device = (await _android.devices()).find((d) => d.serial() === serial); const p = await (await device.webView({ pkg: 'com.phoenixkola.moonrelic' })).page(); p.setDefaultTimeout(9000); const errors = []; p.on('console', (m) => ['error', 'warning'].includes(m.type()) && errors.push(m.text())); p.on('pageerror', (e) => errors.push(e.message));
+const { writeFileSync } = await import('node:fs'); let n = 0; const shot = () => writeFileSync(`${out}/p${n++}.png`, adb('exec-out', 'screencap', '-p')); const wait = (t) => p.waitForTimeout(t); const dpr = await p.evaluate(() => devicePixelRatio);
+const at = async (sel, text) => { const l = p.locator(sel, text ? { hasText: text } : {}).first(); await l.waitFor(); const r = await l.boundingBox(); return [Math.round((r.x + r.width / 2) * dpr), Math.round((r.y + r.height / 2) * dpr)].map(String); };
+const tap = async (sel, text) => adb('shell', 'input', 'tap', ...(await at(sel, text)));
+await p.reload(); await p.waitForSelector('body.ready'); await wait(2500); console.log(JSON.stringify(await p.evaluate(() => ({ w: innerWidth, h: innerHeight, native: 'Capacitor' in window, dpr: devicePixelRatio })))); await shot();
+await tap('.tbtn', 'New tale'); await wait(1200); await tap('[data-k=rogue]'); await wait(900); await shot(); await tap('.btn.primary'); for (let i = 0; i < 3; i++) { await wait(900); await tap('.prologue'); } await wait(3500); await shot();
+await tap('.npc'); await wait(1500); await shot(); adb('shell', 'input', 'keyevent', '4'); await wait(700); const closed = await p.locator('.talk').count(); adb('shell', 'input', 'keyevent', '4'); await wait(700); const paused = await p.locator('.sheet.menu').count(); await shot(); await tap('.sheet .btn.primary'); await wait(500);
+await tap('.exit.north'); await wait(3500); await tap('.exit.north'); await wait(3500); const room = await p.locator('.place h1').textContent(); let fought = false;
+for (let i = 0; i < 6 && !(await p.locator('.act').count()); i++) { await tap('.exit.north,.exit.east'); await wait(4200); } fought = (await p.locator('.act').count()) > 0; await wait(1500); await shot();
+if (fought) { const [x, y] = await at('.act[data-key="3"]'); adb('shell', 'input', 'swipe', x, y, x, y, '900'); await tap('.act[data-key="1"]'); await wait(2600); await shot(); }
+const f = await p.evaluate(async () => { const t = []; let a = performance.now(); for (let i = 0; i < 90; i++) { await new Promise(requestAnimationFrame); const c = performance.now(); t.push(c - a); a = c; } return t.sort((x, y) => x - y)[45]; });
+console.log(JSON.stringify({ backClosesTalk: closed === 0, backPauses: paused === 1, room, fought, hero: await p.evaluate(() => JSON.parse(localStorage["dma.save.auto"]).state.player.cls), frame: f, errors: [...new Set(errors)].slice(0, 5) })); await device.close(); process.exit(0);

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">The Moon Relic</string>
+    <string name="title_activity_main">The Moon Relic</string>
+    <string name="package_name">com.phoenixkola.moonrelic</string>
+    <string name="custom_url_scheme">com.phoenixkola.moonrelic</string>
+</resources>

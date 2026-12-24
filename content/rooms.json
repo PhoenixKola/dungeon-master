@@ -8,13 +8,13 @@
       "west": "old_bridge",
       "south": "smithy"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [],
     "npc_id": "elder",
     "enemy_ids": [],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "village",
+    "safe": true
   },
   "merchant_shop": {
     "name": "Merchant Shop",
@@ -22,13 +22,13 @@
     "exits": {
       "west": "village_square"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [],
     "npc_id": "merchant",
     "enemy_ids": [],
     "event_chance": 0.12,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "village",
+    "safe": true
   },
   "forest_path": {
     "name": "Forest Path",
@@ -39,8 +39,6 @@
       "east": "watchtower_ruins",
       "west": "misty_grove"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "forest_herb"
     ],
@@ -50,7 +48,8 @@
     "random_monsters": [
       "wolf",
       "goblin"
-    ]
+    ],
+    "region": "forest"
   },
   "misty_grove": {
     "name": "Misty Grove",
@@ -60,8 +59,6 @@
       "north": "spider_hollow",
       "west": "frostfall_cave"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "forest_herb",
       "mana_tonic"
@@ -72,7 +69,8 @@
     "random_monsters": [
       "wolf",
       "shadow_spider"
-    ]
+    ],
+    "region": "forest"
   },
   "spider_hollow": {
     "name": "Spider Hollow",
@@ -80,8 +78,6 @@
     "exits": {
       "south": "misty_grove"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "smoke_bomb"
     ],
@@ -91,37 +87,36 @@
       "shadow_spider"
     ],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "forest"
   },
   "old_bridge": {
     "name": "Old Bridge",
-    "description": "A cracked bridge crosses a narrow ravine. A rusted lever sits half-buried in the woodwork. The wind howls below.",
+    "description": "A cracked bridge crosses a narrow ravine. A rusted lever sits half-buried in the woodwork, its chains vanishing north into the gorge. The wind howls below.",
     "exits": {
       "east": "village_square",
-      "west": "watchtower_ruins",
       "south": "abandoned_shrine"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
+    "hidden_exits": {
+      "north": "cave_entrance"
+    },
     "items": [],
     "npc_id": null,
     "enemy_ids": [],
     "event_chance": 0.2,
     "random_monsters": [
       "wolf"
-    ]
+    ],
+    "region": "forest"
   },
   "abandoned_shrine": {
     "name": "Abandoned Shrine",
     "description": "Broken pillars ring a moon-carved altar. A priest tends dead candles and whispers prayers to the fading moon.",
     "exits": {
       "north": "old_bridge",
-      "east": "cave_entrance",
       "south": "moonwell",
       "west": "blighted_marsh"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "potion",
       "mana_tonic"
@@ -129,26 +124,27 @@
     "npc_id": "priest",
     "enemy_ids": [],
     "event_chance": 0.15,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "moon",
+    "safe": true
   },
   "watchtower_ruins": {
     "name": "Watchtower Ruins",
     "description": "The broken watchtower leans over the hill. Captain Vex watches the roads from the rubble with a predator's grin.",
     "exits": {
-      "west": "forest_path",
-      "east": "old_bridge"
+      "west": "forest_path"
     },
     "hidden_exits": {
       "north": "watchtower_cellar"
     },
-    "exit_requirements": {},
     "items": [],
     "npc_id": "bandit",
     "enemy_ids": [],
     "event_chance": 0.18,
     "random_monsters": [
       "bandit_thug"
-    ]
+    ],
+    "region": "forest"
   },
   "watchtower_cellar": {
     "name": "Watchtower Cellar",
@@ -156,8 +152,6 @@
     "exits": {
       "south": "watchtower_ruins"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "iron_sword",
       "chain_charm",
@@ -169,21 +163,18 @@
       "goblin"
     ],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "forest"
   },
   "cave_entrance": {
     "name": "Cave Entrance",
     "description": "A jagged mouth opens in the hillside. Cold air pours from the darkness carrying the smell of wet stone and old ash.",
     "exits": {
       "south": "forest_path",
-      "west": "abandoned_shrine",
       "east": "dark_tunnel"
     },
     "hidden_exits": {
-      "north": "old_bridge"
-    },
-    "exit_requirements": {
-      "north": "bridge_shortcut"
+      "west": "old_bridge"
     },
     "items": [],
     "npc_id": null,
@@ -191,7 +182,8 @@
     "event_chance": 0.3,
     "random_monsters": [
       "cave_bat"
-    ]
+    ],
+    "region": "caves"
   },
   "dark_tunnel": {
     "name": "Dark Tunnel",
@@ -202,8 +194,6 @@
       "north": "ancient_gate",
       "south": "troll_den"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [],
     "npc_id": null,
     "enemy_ids": [],
@@ -213,7 +203,8 @@
       "goblin",
       "skeleton",
       "giant_rat"
-    ]
+    ],
+    "region": "caves"
   },
   "troll_den": {
     "name": "Troll Den",
@@ -221,8 +212,6 @@
     "exits": {
       "north": "dark_tunnel"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "greater_potion"
     ],
@@ -231,7 +220,8 @@
       "cave_troll"
     ],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "caves"
   },
   "goblin_nest": {
     "name": "Goblin Nest",
@@ -239,8 +229,6 @@
     "exits": {
       "west": "dark_tunnel"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "potion"
     ],
@@ -250,7 +238,8 @@
       "goblin"
     ],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "caves"
   },
   "ancient_gate": {
     "name": "Ancient Gate",
@@ -259,7 +248,6 @@
       "south": "dark_tunnel",
       "north": "ancient_chamber"
     },
-    "hidden_exits": {},
     "exit_requirements": {
       "north": "moon_key"
     },
@@ -267,7 +255,8 @@
     "npc_id": null,
     "enemy_ids": [],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "moon"
   },
   "ancient_chamber": {
     "name": "Ancient Chamber",
@@ -275,8 +264,6 @@
     "exits": {
       "south": "ancient_gate"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "moon_relic"
     ],
@@ -287,7 +274,8 @@
       "moon_warden"
     ],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "moon"
   },
   "smithy": {
     "name": "The Smithy",
@@ -295,13 +283,13 @@
     "exits": {
       "north": "village_square"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [],
     "npc_id": "blacksmith",
     "enemy_ids": [],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "village",
+    "safe": true
   },
   "moonwell": {
     "name": "The Moonwell",
@@ -309,15 +297,15 @@
     "exits": {
       "north": "abandoned_shrine"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "elixir"
     ],
     "npc_id": "hermit",
     "enemy_ids": [],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "moon",
+    "safe": true
   },
   "frostfall_cave": {
     "name": "Frostfall Cave",
@@ -326,8 +314,6 @@
       "east": "misty_grove",
       "north": "frostfall_depths"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "mana_tonic"
     ],
@@ -337,7 +323,8 @@
       "frost_wraith"
     ],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "frost"
   },
   "frostfall_depths": {
     "name": "Frostfall Depths",
@@ -345,15 +332,14 @@
     "exits": {
       "south": "frostfall_cave"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [],
     "npc_id": null,
     "enemy_ids": [
       "frost_warden"
     ],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "frost"
   },
   "blighted_marsh": {
     "name": "Blighted Marsh",
@@ -363,8 +349,6 @@
       "west": "drowned_causeway",
       "south": "witch_hut"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "witchbloom"
     ],
@@ -374,7 +358,8 @@
     "random_monsters": [
       "bog_lurker",
       "marsh_wisp"
-    ]
+    ],
+    "region": "mire"
   },
   "drowned_causeway": {
     "name": "Drowned Causeway",
@@ -383,8 +368,6 @@
       "east": "blighted_marsh",
       "north": "sunken_crypt"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [],
     "npc_id": null,
     "enemy_ids": [
@@ -394,7 +377,8 @@
     "random_monsters": [
       "bog_lurker",
       "crypt_shade"
-    ]
+    ],
+    "region": "mire"
   },
   "witch_hut": {
     "name": "Grissel's Hut",
@@ -402,13 +386,12 @@
     "exits": {
       "north": "blighted_marsh"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [],
     "npc_id": "grissel",
     "enemy_ids": [],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "mire"
   },
   "sunken_crypt": {
     "name": "Sunken Crypt",
@@ -417,8 +400,6 @@
       "south": "drowned_causeway",
       "north": "crypt_depths"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [
       "greater_potion"
     ],
@@ -428,7 +409,8 @@
       "skeleton"
     ],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "mire"
   },
   "crypt_depths": {
     "name": "Crypt Depths",
@@ -436,8 +418,6 @@
     "exits": {
       "south": "sunken_crypt"
     },
-    "hidden_exits": {},
-    "exit_requirements": {},
     "items": [],
     "npc_id": null,
     "enemy_ids": [
@@ -445,6 +425,7 @@
       "crypt_shade"
     ],
     "event_chance": 0.0,
-    "random_monsters": []
+    "random_monsters": [],
+    "region": "mire"
   }
 }

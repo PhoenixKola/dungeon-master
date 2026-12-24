@@ -1,7 +1,7 @@
 {
   "warrior": {
     "hp": 40,
-    "attack": 7,
+    "attack": 8,
     "gold": 12,
     "mana": 0,
     "defense": 2,
@@ -73,7 +73,7 @@
   },
   "rogue": {
     "hp": 32,
-    "attack": 8,
+    "attack": 7,
     "gold": 15,
     "mana": 0,
     "defense": 0,
@@ -144,7 +144,7 @@
     }
   },
   "mage": {
-    "hp": 28,
+    "hp": 33,
     "attack": 5,
     "gold": 10,
     "mana": 20,

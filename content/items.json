@@ -174,7 +174,7 @@
   },
   "wolf_pelt": {
     "name": "Wolf Pelt",
-    "type": "consumable",
+    "type": "loot",
     "heal": 0,
     "price": 5,
     "rarity": "common",
@@ -182,7 +182,7 @@
   },
   "goblin_ear": {
     "name": "Goblin Ear",
-    "type": "consumable",
+    "type": "loot",
     "heal": 0,
     "price": 3,
     "rarity": "common",
@@ -207,7 +207,7 @@
     "type": "quest",
     "price": 0,
     "rarity": "uncommon",
-    "description": "A faded map showing hidden paths near the watchtower."
+    "description": "A faded map of the whole valley, every road and ruin inked in a patient hand."
   },
   "antidote": {
     "name": "Antidote",
@@ -229,7 +229,7 @@
     ],
     "price": 7,
     "rarity": "common",
-    "description": "A balanced blade. Hurl it at a foe for instant damage without ending your turn unscathed."
+    "description": "A balanced blade. Hurl it at a foe for instant damage."
   },
   "fire_bomb": {
     "name": "Fire Bomb",

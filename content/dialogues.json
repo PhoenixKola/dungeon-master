@@ -21,12 +21,13 @@
     {
       "key": "trade",
       "label": "Open trade",
-      "response": "Mira lays out her goods and watches your purse closely. Browse the shop panel to buy items."
+      "response": "Mira lays out her goods and watches your purse closely.",
+      "effect": "trade"
     },
     {
       "key": "discount",
       "label": "Negotiate a discount",
-      "response": "Mira laughs, then grudgingly agrees to a temporary 20% discount. Do not waste it.",
+      "response": "Mira laughs, then grudgingly takes a fifth off everything. \"Until you walk out that door. Do not waste it.\"",
       "effect": "discount"
     },
     {
@@ -39,14 +40,14 @@
     {
       "key": "trade",
       "label": "Browse the forge's wares",
-      "response": "Bram waves a soot-stained hand at his racks of steel. Browse the shop panel to buy."
+      "response": "Bram waves a soot-stained hand at his racks of steel.",
+      "effect": "trade"
     },
     {
       "key": "reforge",
-      "label": "Reforge my weapon (25 gold)",
+      "label": "Reforge my weapon",
       "response": "Bram takes your blade to the anvil and rings it like a bell.",
-      "effect": "upgrade_weapon",
-      "cost": 25
+      "effect": "upgrade_weapon"
     },
     {
       "key": "lore",
@@ -144,6 +145,12 @@
     }
   ],
   "grissel": [
+    {
+      "key": "trade",
+      "label": "See what she sells",
+      "response": "Grissel sweeps a cat, or something like one, off the counter.",
+      "effect": "trade"
+    },
     {
       "key": "mire",
       "label": "Ask about the marsh",

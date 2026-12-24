@@ -1,5 +1,0 @@
-# Test + tooling deps.
-pytest>=8.0
-requests>=2.31     # tools/ open5e importer only; the game never calls out
-Pillow>=10.0       # tools/generate_* asset pipeline
-numpy>=1.26        # tools/generate_audio.py
